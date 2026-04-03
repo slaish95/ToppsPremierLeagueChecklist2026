@@ -138,6 +138,12 @@ def main():
     </p>
     """, unsafe_allow_html=True)
 
+    st.markdown("""
+    <p style='text-align: center; color: gray; font-size:14px;'>
+    <b>Fan-made tool:</b> This project is a personal collection tracker and is not affiliated with or endorsed by Topps or the Premier League.
+    </p>
+    """, unsafe_allow_html=True)
+
     st.divider()
 
     st.sidebar.image("logo.png", width=150)
@@ -253,6 +259,8 @@ def main():
         if cols[6].button("+", key=f"plus_{row_id}"):
             increment(row_id)
             st.rerun()
+        
+    
 
 
 if __name__ == "__main__":

@@ -226,7 +226,7 @@ def main():
 
     filtered = apply_filters(df, selected_subsets, selected_teams)
 
-    ITEMS_PER_PAGE = 25
+    ITEMS_PER_PAGE = 20
     total_pages = max(1, (len(filtered) - 1) // ITEMS_PER_PAGE + 1)
     
     if "page_number" not in st.session_state:

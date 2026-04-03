@@ -226,7 +226,34 @@ def main():
 
     filtered = apply_filters(df, selected_subsets, selected_teams)
 
-    st.write(f"Showing {len(filtered)} cards")
+    ITEMS_PER_PAGE = 25
+    total_pages = max(1, (len(filtered) - 1) // ITEMS_PER_PAGE + 1)
+    
+    if "page_number" not in st.session_state:
+        st.session_state.page_number = 1
+        
+    # Ensure page number is within valid range after filtering
+    if st.session_state.page_number > total_pages:
+        st.session_state.page_number = total_pages
+    if st.session_state.page_number < 1:
+        st.session_state.page_number = 1
+
+    col1, col2, col3 = st.columns([1, 2, 1])
+    
+    with col1:
+        if st.button("⬅️ Previous", disabled=(st.session_state.page_number <= 1), use_container_width=True):
+            st.session_state.page_number -= 1
+            st.rerun()
+            
+    with col2:
+        st.markdown(f"<p style='text-align: center; font-weight: bold;'>Page {st.session_state.page_number} of {total_pages}<br/><span style='font-size: 0.8em; font-weight: normal; color: gray;'>Showing {len(filtered)} cards total</span></p>", unsafe_allow_html=True)
+        
+    with col3:
+        if st.button("Next ➡️", disabled=(st.session_state.page_number >= total_pages), use_container_width=True):
+            st.session_state.page_number += 1
+            st.rerun()
+
+    st.divider()
 
     header = st.columns([1.2, 2.8, 2.2, 2.6, 0.8, 1.0, 0.8])
     header[0].write("**Code**")
@@ -235,14 +262,18 @@ def main():
     header[3].write("**Player(s)**")
     header[5].write("**Owned**")
 
-    for _, row in filtered.iterrows():
+    start_idx = (st.session_state.page_number - 1) * ITEMS_PER_PAGE
+    end_idx = start_idx + ITEMS_PER_PAGE
+    paginated_filtered = filtered.iloc[start_idx:end_idx]
+
+    for _, row in paginated_filtered.iterrows():
         row_id = str(row["row_id"])
 
         player_text = str(row["player_1"])
         if str(row["player_2"]).strip():
             player_text += f" / {row['player_2']}"
 
-        cols = st.columns([1.2, 2.8, 2.2, 2.6, 1.0, 0.8, 0.8])
+        cols = st.columns([1.2, 2.8, 2.2, 2.6, 0.8, 1.0, 0.8])
 
         cols[0].write(str(row["card_code"]))
         cols[1].write(str(row["subset"]))

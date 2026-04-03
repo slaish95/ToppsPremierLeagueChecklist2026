@@ -1,0 +1,893 @@
+﻿card_code,subset,team,player_1,player_2,position_1,position_2,is_multi_player,special_note,source_page
+2,BASE PLAYERS,Arsenal,Raya,,Goalkeeper,,False,,1
+3,BASE PLAYERS,Arsenal,Saliba,,Defender,,False,,1
+4,BASE PLAYERS,Arsenal,Magalhães,,Defender,,False,,1
+5,BASE PLAYERS,Arsenal,Timber,,Defender,,False,,1
+6,BASE PLAYERS,Arsenal,Merino,,Midfielder,,False,,1
+7,BASE PLAYERS,Arsenal,Partey,,Midfielder,,False,,1
+8,BASE PLAYERS,Arsenal,Rice,,Midfielder,,False,,1
+9,BASE PLAYERS,Arsenal,Lewis-Skelly,,Midfielder,,False,,1
+10,BASE PLAYERS,Arsenal,Ødegaard,,Midfielder,,False,,1
+11,BASE PLAYERS,Arsenal,Nwaneri,,Forward,,False,,1
+12,BASE PLAYERS,Arsenal,Saka,,Forward,,False,,1
+13,BASE PLAYERS,Arsenal,Martinelli,,Forward,,False,,1
+14,BASE PLAYERS,Arsenal,Trossard,,Forward,,False,,1
+15,BASE PLAYERS,Arsenal,Havertz,,Forward,,False,,1
+20,BASE PLAYERS,Aston Villa,Martínez,,Goalkeeper,,False,,1
+21,BASE PLAYERS,Aston Villa,Torres,,Defender,,False,,1
+22,BASE PLAYERS,Aston Villa,Konsa,,Defender,,False,,1
+23,BASE PLAYERS,Aston Villa,Cash,,Defender,,False,,1
+24,BASE PLAYERS,Aston Villa,Digne,,Defender,,False,,1
+25,BASE PLAYERS,Aston Villa,Kamara,,Midfielder,,False,,1
+26,BASE PLAYERS,Aston Villa,Onana,,Midfielder,,False,,1
+27,BASE PLAYERS,Aston Villa,McGinn,,Midfielder,,False,,1
+28,BASE PLAYERS,Aston Villa,Tielemans,,Midfielder,,False,,1
+29,BASE PLAYERS,Aston Villa,Ramsey,,Midfielder,,False,,1
+30,BASE PLAYERS,Aston Villa,Rogers,,Midfielder,,False,,1
+31,BASE PLAYERS,Aston Villa,Barry,,Forward,,False,,1
+32,BASE PLAYERS,Aston Villa,Malen,,Forward,,False,,1
+33,BASE PLAYERS,Aston Villa,Watkins,,Forward,,False,,1
+38,BASE PLAYERS,AFC Bournemouth,Arrizabalaga,,Goalkeeper,,False,,1
+39,BASE PLAYERS,AFC Bournemouth,Zabarnyi,,Defender,,False,,1
+40,BASE PLAYERS,AFC Bournemouth,Huijsen,,Defender,,False,,1
+41,BASE PLAYERS,AFC Bournemouth,Soler,,Defender,,False,,1
+42,BASE PLAYERS,AFC Bournemouth,Kerkez,,Defender,,False,,1
+43,BASE PLAYERS,AFC Bournemouth,Adams,,Midfielder,,False,,1
+44,BASE PLAYERS,AFC Bournemouth,Cook,,Midfielder,,False,,1
+45,BASE PLAYERS,AFC Bournemouth,Christie,,Midfielder,,False,,1
+46,BASE PLAYERS,AFC Bournemouth,Sinisterra,,Forward,,False,,1
+47,BASE PLAYERS,AFC Bournemouth,Semenyo,,Forward,,False,,1
+48,BASE PLAYERS,AFC Bournemouth,Kluivert,,Forward,,False,,1
+49,BASE PLAYERS,AFC Bournemouth,Kroupi,,Forward,,False,,1
+50,BASE PLAYERS,AFC Bournemouth,Ouattara,,Forward,,False,,1
+51,BASE PLAYERS,AFC Bournemouth,Evanilson,,Forward,,False,,1
+56,BASE PLAYERS,Brentford,Flekken,,Goalkeeper,,False,,2
+57,BASE PLAYERS,Brentford,Collins,,Defender,,False,,2
+58,BASE PLAYERS,Brentford,van den Berg,,Defender,,False,,2
+59,BASE PLAYERS,Brentford,Kayode,,Defender,,False,,2
+60,BASE PLAYERS,Brentford,Nørgaard,,Midfielder,,False,,2
+61,BASE PLAYERS,Brentford,Jensen,,Midfielder,,False,,2
+62,BASE PLAYERS,Brentford,Janelt,,Midfielder,,False,,2
+63,BASE PLAYERS,Brentford,Damsgaard,,Midfielder,,False,,2
+64,BASE PLAYERS,Brentford,Carvalho,,Midfielder,,False,,2
+65,BASE PLAYERS,Brentford,Schade,,Forward,,False,,2
+66,BASE PLAYERS,Brentford,Lewis-Potter,,Forward,,False,,2
+67,BASE PLAYERS,Brentford,Nunes,,Forward,,False,,2
+68,BASE PLAYERS,Brentford,Mbeumo,,Forward,,False,,2
+69,BASE PLAYERS,Brentford,Wissa,,Forward,,False,,2
+74,BASE PLAYERS,Brighton & Hove Albion,Verbruggen,,Goalkeeper,,False,,2
+75,BASE PLAYERS,Brighton & Hove Albion,van Hecke,,Defender,,False,,2
+76,BASE PLAYERS,Brighton & Hove Albion,Estupiñán,,Defender,,False,,2
+77,BASE PLAYERS,Brighton & Hove Albion,Dunk,,Defender,,False,,2
+78,BASE PLAYERS,Brighton & Hove Albion,Hinshelwood,,Midfielder,,False,,2
+79,BASE PLAYERS,Brighton & Hove Albion,Minteh,,Midfielder,,False,,2
+80,BASE PLAYERS,Brighton & Hove Albion,Baleba,,Midfielder,,False,,2
+81,BASE PLAYERS,Brighton & Hove Albion,Do-young,,Midfielder,,False,,2
+82,BASE PLAYERS,Brighton & Hove Albion,Ayari,,Midfielder,,False,,2
+83,BASE PLAYERS,Brighton & Hove Albion,Mitoma,,Forward,,False,,2
+84,BASE PLAYERS,Brighton & Hove Albion,Tzimas,,Forward,,False,,2
+85,BASE PLAYERS,Brighton & Hove Albion,Welbeck,,Forward,,False,,2
+86,BASE PLAYERS,Brighton & Hove Albion,Rutter,,Forward,,False,,2
+87,BASE PLAYERS,Brighton & Hove Albion,Pedro,,Forward,,False,,2
+92,BASE PLAYERS,Chelsea,Sánchez,,Goalkeeper,,False,,2
+93,BASE PLAYERS,Chelsea,Colwill,,Defender,,False,,2
+94,BASE PLAYERS,Chelsea,Adarabioyo,,Defender,,False,,2
+95,BASE PLAYERS,Chelsea,James,,Defender,,False,,2
+96,BASE PLAYERS,Chelsea,Cucurella,,Defender,,False,,2
+97,BASE PLAYERS,Chelsea,Murray-Campbell,,Defender,,False,,2
+98,BASE PLAYERS,Chelsea,Caicedo,,Midfielder,,False,,2
+99,BASE PLAYERS,Chelsea,Fernández,,Midfielder,,False,,2
+100,BASE PLAYERS,Chelsea,Palmer,,Midfielder,,False,,2
+101,BASE PLAYERS,Chelsea,Páez,,Midfielder,,False,,2
+102,BASE PLAYERS,Chelsea,Neto,,Forward,,False,,2
+103,BASE PLAYERS,Chelsea,Madueke,,Forward,,False,,2
+104,BASE PLAYERS,Chelsea,Jackson,,Forward,,False,,2
+105,BASE PLAYERS,Chelsea,Estêvão,,Forward,,False,,2
+110,BASE PLAYERS,Crystal Palace,Henderson,,Goalkeeper,,False,,2
+111,BASE PLAYERS,Crystal Palace,Mitchell,,Defender,,False,,2
+112,BASE PLAYERS,Crystal Palace,Riad,,Defender,,False,,2
+113,BASE PLAYERS,Crystal Palace,Lacroix,,Defender,,False,,2
+114,BASE PLAYERS,Crystal Palace,Guéhi,,Defender,,False,,2
+115,BASE PLAYERS,Crystal Palace,Richards,,Defender,,False,,2
+116,BASE PLAYERS,Crystal Palace,Muñoz,,Defender,,False,,2
+117,BASE PLAYERS,Crystal Palace,Wharton,,Midfielder,,False,,3
+118,BASE PLAYERS,Crystal Palace,Esse,,Midfielder,,False,,3
+119,BASE PLAYERS,Crystal Palace,Kamada,,Midfielder,,False,,3
+120,BASE PLAYERS,Crystal Palace,Eze,,Midfielder,,False,,3
+121,BASE PLAYERS,Crystal Palace,Sarr,,Forward,,False,,3
+122,BASE PLAYERS,Crystal Palace,Nketiah,,Forward,,False,,3
+123,BASE PLAYERS,Crystal Palace,Mateta,,Forward,,False,,3
+128,BASE PLAYERS,Everton,Pickford,,Goalkeeper,,False,,3
+129,BASE PLAYERS,Everton,Tarkowski,,Defender,,False,,3
+130,BASE PLAYERS,Everton,Branthwaite,,Defender,,False,,3
+131,BASE PLAYERS,Everton,Mykolenko,,Defender,,False,,3
+132,BASE PLAYERS,Everton,O'Brien,,Defender,,False,,3
+133,BASE PLAYERS,Everton,Patterson,,Defender,,False,,3
+134,BASE PLAYERS,Everton,Dixon,,Defender,,False,,3
+135,BASE PLAYERS,Everton,Iroegbunam,,Midfielder,,False,,3
+136,BASE PLAYERS,Everton,Armstrong,,Midfielder,,False,,3
+137,BASE PLAYERS,Everton,Garner,,Midfielder,,False,,3
+138,BASE PLAYERS,Everton,McNeil,,Forward,,False,,3
+139,BASE PLAYERS,Everton,Ndiaye,,Forward,,False,,3
+140,BASE PLAYERS,Everton,Beto,,Forward,,False,,3
+141,BASE PLAYERS,Everton,Chermiti,,Forward,,False,,3
+146,BASE PLAYERS,Fulham,Leno,,Goalkeeper,,False,,3
+147,BASE PLAYERS,Fulham,Bassey,,Defender,,False,,3
+148,BASE PLAYERS,Fulham,Andersen,,Defender,,False,,3
+149,BASE PLAYERS,Fulham,Berge,,Midfielder,,False,,3
+150,BASE PLAYERS,Fulham,Robinson,,Defender,,False,,3
+151,BASE PLAYERS,Fulham,Lukić,,Midfielder,,False,,3
+152,BASE PLAYERS,Fulham,King,,Midfielder,,False,,3
+153,BASE PLAYERS,Fulham,Pereira,,Midfielder,,False,,3
+154,BASE PLAYERS,Fulham,Iwobi,,Midfielder,,False,,3
+155,BASE PLAYERS,Fulham,Smith Rowe,,Midfielder,,False,,3
+156,BASE PLAYERS,Fulham,Wilson,,Midfielder,,False,,3
+157,BASE PLAYERS,Fulham,Traoré,,Forward,,False,,3
+158,BASE PLAYERS,Fulham,Muniz,,Forward,,False,,3
+159,BASE PLAYERS,Fulham,Jiménez,,Forward,,False,,3
+164,BASE PLAYERS,Liverpool FC,Becker,,Goalkeeper,,False,,3
+165,BASE PLAYERS,Liverpool FC,van Dijk,,Defender,,False,,3
+166,BASE PLAYERS,Liverpool FC,Konaté,,Defender,,False,,3
+167,BASE PLAYERS,Liverpool FC,Robertson,,Defender,,False,,3
+168,BASE PLAYERS,Liverpool FC,Bradley,,Defender,,False,,3
+169,BASE PLAYERS,Liverpool FC,Gravenberch,,Midfielder,,False,,3
+170,BASE PLAYERS,Liverpool FC,Mac Allister,,Midfielder,,False,,3
+171,BASE PLAYERS,Liverpool FC,Szoboszlai,,Midfielder,,False,,3
+172,BASE PLAYERS,Liverpool FC,Ngumoha,,Forward,,False,,3
+173,BASE PLAYERS,Liverpool FC,Díaz,,Forward,,False,,3
+174,BASE PLAYERS,Liverpool FC,Salah,,Forward,,False,,3
+175,BASE PLAYERS,Liverpool FC,Gakpo,,Forward,,False,,3
+176,BASE PLAYERS,Liverpool FC,Jota,,Forward,,False,,3
+177,BASE PLAYERS,Liverpool FC,Núñez,,Forward,,False,,3
+182,BASE PLAYERS,Manchester City,Ederson,,Goalkeeper,,False,,4
+183,BASE PLAYERS,Manchester City,Dias,,Defender,,False,,4
+184,BASE PLAYERS,Manchester City,Gvardiol,,Defender,,False,,4
+185,BASE PLAYERS,Manchester City,Reis,,Defender,,False,,4
+186,BASE PLAYERS,Manchester City,Mukasa,,Midfielder,,False,,4
+187,BASE PLAYERS,Manchester City,González,,Midfielder,,False,,4
+188,BASE PLAYERS,Manchester City,Rodri,,Midfielder,,False,,4
+189,BASE PLAYERS,Manchester City,Doku,,Midfielder,,False,,4
+190,BASE PLAYERS,Manchester City,Foden,,Midfielder,,False,,4
+191,BASE PLAYERS,Manchester City,Silva,,Midfielder,,False,,4
+192,BASE PLAYERS,Manchester City,Sávio,,Midfielder,,False,,4
+193,BASE PLAYERS,Manchester City,Heskey,,Forward,,False,,4
+194,BASE PLAYERS,Manchester City,Marmoush,,Forward,,False,,4
+195,BASE PLAYERS,Manchester City,Haaland,,Forward,,False,,4
+200,BASE PLAYERS,Manchester United,Onana,,Goalkeeper,,False,,4
+201,BASE PLAYERS,Manchester United,de Ligt,,Defender,,False,,4
+202,BASE PLAYERS,Manchester United,Yoro,,Defender,,False,,4
+203,BASE PLAYERS,Manchester United,Martínez,,Defender,,False,,4
+204,BASE PLAYERS,Manchester United,Dalot,,Defender,,False,,4
+205,BASE PLAYERS,Manchester United,Koné,,Midfielder,,False,,4
+206,BASE PLAYERS,Manchester United,Mainoo,,Midfielder,,False,,4
+207,BASE PLAYERS,Manchester United,Ugarte,,Midfielder,,False,,4
+208,BASE PLAYERS,Manchester United,Fernandes,,Midfielder,,False,,4
+209,BASE PLAYERS,Manchester United,Lacey,,Forward,,False,,4
+210,BASE PLAYERS,Manchester United,Garnacho,,Forward,,False,,4
+211,BASE PLAYERS,Manchester United,Amad,,Forward,,False,,4
+212,BASE PLAYERS,Manchester United,Zirkzee,,Forward,,False,,4
+213,BASE PLAYERS,Manchester United,Højlund,,Forward,,False,,4
+218,BASE PLAYERS,Newcastle United,Pope,,Goalkeeper,,False,,4
+219,BASE PLAYERS,Newcastle United,Burn,,Defender,,False,,4
+220,BASE PLAYERS,Newcastle United,Botman,,Defender,,False,,4
+221,BASE PLAYERS,Newcastle United,Schär,,Defender,,False,,4
+222,BASE PLAYERS,Newcastle United,Livramento,,Defender,,False,,4
+223,BASE PLAYERS,Newcastle United,Hall,,Defender,,False,,4
+224,BASE PLAYERS,Newcastle United,Miley,,Midfielder,,False,,4
+225,BASE PLAYERS,Newcastle United,Tonali,,Midfielder,,False,,4
+226,BASE PLAYERS,Newcastle United,Joelinton,,Midfielder,,False,,4
+227,BASE PLAYERS,Newcastle United,Guimarães,,Midfielder,,False,,4
+228,BASE PLAYERS,Newcastle United,Murphy,,Midfielder,,False,,4
+229,BASE PLAYERS,Newcastle United,Barnes,,Forward,,False,,4
+230,BASE PLAYERS,Newcastle United,Gordon,,Forward,,False,,4
+231,BASE PLAYERS,Newcastle United,Isak,,Forward,,False,,4
+236,BASE PLAYERS,Nottingham Forest,Sels,,Goalkeeper,,False,,4
+237,BASE PLAYERS,Nottingham Forest,Milenković,,Defender,,False,,4
+238,BASE PLAYERS,Nottingham Forest,Aina,,Defender,,False,,4
+239,BASE PLAYERS,Nottingham Forest,Murillo,,Defender,,False,,4
+240,BASE PLAYERS,Nottingham Forest,Williams,,Defender,,False,,4
+241,BASE PLAYERS,Nottingham Forest,Abbott,,Defender,,False,,4
+242,BASE PLAYERS,Nottingham Forest,Yates,,Midfielder,,False,,5
+243,BASE PLAYERS,Nottingham Forest,Sangaré,,Midfielder,,False,,5
+244,BASE PLAYERS,Nottingham Forest,Anderson,,Midfielder,,False,,5
+245,BASE PLAYERS,Nottingham Forest,Gibbs-White,,Midfielder,,False,,5
+246,BASE PLAYERS,Nottingham Forest,Hudson-Odoi,,Forward,,False,,5
+247,BASE PLAYERS,Nottingham Forest,Elanga,,Forward,,False,,5
+248,BASE PLAYERS,Nottingham Forest,Awoniyi,,Forward,,False,,5
+249,BASE PLAYERS,Nottingham Forest,Wood,,Forward,,False,,5
+254,BASE PLAYERS,Tottenham Hotspur,Kinský,,Goalkeeper,,False,,5
+255,BASE PLAYERS,Tottenham Hotspur,Porro,,Defender,,False,,5
+256,BASE PLAYERS,Tottenham Hotspur,van de Ven,,Defender,,False,,5
+257,BASE PLAYERS,Tottenham Hotspur,Romero,,Defender,,False,,5
+258,BASE PLAYERS,Tottenham Hotspur,Udogie,,Defender,,False,,5
+259,BASE PLAYERS,Tottenham Hotspur,Gray,,Midfielder,,False,,5
+260,BASE PLAYERS,Tottenham Hotspur,Kulusevski,,Midfielder,,False,,5
+261,BASE PLAYERS,Tottenham Hotspur,Bergvall,,Midfielder,,False,,5
+262,BASE PLAYERS,Tottenham Hotspur,Maddison,,Midfielder,,False,,5
+263,BASE PLAYERS,Tottenham Hotspur,Lankshear,,Forward,,False,,5
+264,BASE PLAYERS,Tottenham Hotspur,Heung-Min,,Forward,,False,,5
+265,BASE PLAYERS,Tottenham Hotspur,Johnson,,Forward,,False,,5
+266,BASE PLAYERS,Tottenham Hotspur,Moore,,Forward,,False,,5
+267,BASE PLAYERS,Tottenham Hotspur,Solanke,,Forward,,False,,5
+272,BASE PLAYERS,West Ham United,Areola,,Goalkeeper,,False,,5
+273,BASE PLAYERS,West Ham United,Todibo,,Defender,,False,,5
+274,BASE PLAYERS,West Ham United,Kilman,,Defender,,False,,5
+275,BASE PLAYERS,West Ham United,Wan-Bissaka,,Defender,,False,,5
+276,BASE PLAYERS,West Ham United,Palmieri,,Defender,,False,,5
+277,BASE PLAYERS,West Ham United,Scarles,,Defender,,False,,5
+278,BASE PLAYERS,West Ham United,Souček,,Midfielder,,False,,5
+279,BASE PLAYERS,West Ham United,Álvarez,,Midfielder,,False,,5
+280,BASE PLAYERS,West Ham United,Rodríguez,,Midfielder,,False,,5
+281,BASE PLAYERS,West Ham United,Kudus,,Midfielder,,False,,5
+282,BASE PLAYERS,West Ham United,Füllkrug,,Forward,,False,,5
+283,BASE PLAYERS,West Ham United,Summerville,,Forward,,False,,5
+284,BASE PLAYERS,West Ham United,Bowen,,Forward,,False,,5
+285,BASE PLAYERS,West Ham United,Guilherme,,Forward,,False,,5
+290,BASE PLAYERS,Wolverhampton Wanderers,Sá,,Goalkeeper,,False,,5
+291,BASE PLAYERS,Wolverhampton Wanderers,Semedo,,Defender,,False,,5
+292,BASE PLAYERS,Wolverhampton Wanderers,Djiga,,Defender,,False,,5
+293,BASE PLAYERS,Wolverhampton Wanderers,Agbadou,,Defender,,False,,5
+294,BASE PLAYERS,Wolverhampton Wanderers,Gomes,,Defender,,False,,5
+295,BASE PLAYERS,Wolverhampton Wanderers,Aït-Nouri,,Defender,,False,,5
+296,BASE PLAYERS,Wolverhampton Wanderers,Munetsi,,Midfielder,,False,,5
+297,BASE PLAYERS,Wolverhampton Wanderers,André,,Midfielder,,False,,5
+298,BASE PLAYERS,Wolverhampton Wanderers,Gomes,,Midfielder,,False,,5
+299,BASE PLAYERS,Wolverhampton Wanderers,Gomes,,Forward,,False,,5
+300,BASE PLAYERS,Wolverhampton Wanderers,Guedes,,Forward,,False,,5
+301,BASE PLAYERS,Wolverhampton Wanderers,Hee-Chan,,Forward,,False,,5
+302,BASE PLAYERS,Wolverhampton Wanderers,Strand Larsen,,Forward,,False,,5
+303,BASE PLAYERS,Wolverhampton Wanderers,Cunha,,Forward,,False,,6
+308,BASE PLAYERS,Burnley FC,Trafford,,Goalkeeper,,False,,6
+309,BASE PLAYERS,Burnley FC,Estève,,Defender,,False,,6
+310,BASE PLAYERS,Burnley FC,Humphreys,,Defender,,False,,6
+311,BASE PLAYERS,Burnley FC,Roberts,,Defender,,False,,6
+312,BASE PLAYERS,Burnley FC,Pires,,Defender,,False,,6
+313,BASE PLAYERS,Burnley FC,Laurent,,Midfielder,,False,,6
+314,BASE PLAYERS,Burnley FC,Cullen,,Midfielder,,False,,6
+315,BASE PLAYERS,Burnley FC,Brownhill,,Midfielder,,False,,6
+316,BASE PLAYERS,Burnley FC,Hannibal,,Midfielder,,False,,6
+317,BASE PLAYERS,Burnley FC,Edwards,,Forward,,False,,6
+318,BASE PLAYERS,Burnley FC,Foster,,Forward,,False,,6
+319,BASE PLAYERS,Burnley FC,Koleosho,,Forward,,False,,6
+320,BASE PLAYERS,Burnley FC,Anthony,,Forward,,False,,6
+321,BASE PLAYERS,Burnley FC,Banel,,Forward,,False,,6
+326,BASE PLAYERS,Leeds United,Meslier,,Goalkeeper,,False,,6
+327,BASE PLAYERS,Leeds United,Rodon,,Defender,,False,,6
+328,BASE PLAYERS,Leeds United,Struijk,,Defender,,False,,6
+329,BASE PLAYERS,Leeds United,Bogle,,Defender,,False,,6
+330,BASE PLAYERS,Leeds United,Ampadu,,Defender,,False,,6
+331,BASE PLAYERS,Leeds United,Tanaka,,Midfielder,,False,,6
+332,BASE PLAYERS,Leeds United,Aaronson,,Midfielder,,False,,6
+333,BASE PLAYERS,Leeds United,Gruev,,Midfielder,,False,,6
+334,BASE PLAYERS,Leeds United,Gray,,Forward,,False,,6
+335,BASE PLAYERS,Leeds United,Joseph,,Forward,,False,,6
+336,BASE PLAYERS,Leeds United,Gnonto,,Forward,,False,,6
+337,BASE PLAYERS,Leeds United,James,,Forward,,False,,6
+338,BASE PLAYERS,Leeds United,Bamford,,Forward,,False,,6
+339,BASE PLAYERS,Leeds United,Piroe,,Forward,,False,,6
+344,BASE PLAYERS,Sunderland,Patterson,,Goalkeeper,,False,,6
+345,BASE PLAYERS,Sunderland,Hume,,Defender,,False,,6
+346,BASE PLAYERS,Sunderland,Cirkin,,Defender,,False,,6
+347,BASE PLAYERS,Sunderland,O'Nien,,Defender,,False,,6
+348,BASE PLAYERS,Sunderland,Ballard,,Defender,,False,,6
+349,BASE PLAYERS,Sunderland,Rigg,,Midfielder,,False,,6
+350,BASE PLAYERS,Sunderland,Neil,,Midfielder,,False,,6
+351,BASE PLAYERS,Sunderland,Browne,,Midfielder,,False,,6
+352,BASE PLAYERS,Sunderland,Bellingham,,Midfielder,,False,,6
+353,BASE PLAYERS,Sunderland,Le Fée,,Midfielder,,False,,6
+354,BASE PLAYERS,Sunderland,Mundle,,Forward,,False,,6
+355,BASE PLAYERS,Sunderland,Roberts,,Forward,,False,,6
+356,BASE PLAYERS,Sunderland,Mayenda,,Forward,,False,,6
+357,BASE PLAYERS,Sunderland,Isidor,,Forward,,False,,6
+AC-AC,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Cole,,Defender,,False,,16
+AC-AE,BASE PLAYERS AUTOGRAPH VARIATION,Nottingham Forest,Elanga,,Forward,,False,,18
+AC-AG,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Gordon,,Forward,,False,,18
+AC-AGR,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Gray,,Midfielder,,False,,18
+AC-AO,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Onana,,Goalkeeper,,False,,17
+AC-AW,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Wharton,,Midfielder,,False,,17
+AC-AWB,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Wan-Bissaka,,Defender,,False,,18
+AC-BF,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Fernandes,,Midfielder,,False,,18
+AC-BG,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Guimarães,,Midfielder,,False,,18
+AC-BS,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Silva,,Midfielder,,False,,17
+AC-BSA,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Saka,,Forward,,False,,19
+AC-BZ,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Zamora,,Forward,,False,,18
+AC-CA,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Azpilicueta,,Defender,,False,,16
+AC-CBR,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Bradley,,Defender,,False,,17
+AC-CG,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Gakpo,,Forward,,False,,17
+AC-CP,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Palmer,,Midfielder,,False,,16
+AC-CR,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Richards,,Defender,,False,,16
+AC-CRI,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Riad,,Defender,,False,,16
+AC-CRO,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Romero,,Defender,,False,,18
+AC-CW,BASE PLAYERS AUTOGRAPH VARIATION,Nottingham Forest,Wood,,Forward,,False,,18
+AC-DC,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Costa,,Forward,,False,,16
+AC-DD,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Dalot,,Defender,,False,,17
+AC-DJ,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Jota,,Forward,,False,,17
+AC-DK,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Kulusevski,,Midfielder,,False,,18
+AC-DMA,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Malen,,Forward,,False,,16
+AC-DMU,BASE PLAYERS AUTOGRAPH VARIATION,Fulham,Murphy,,Midfielder,,False,,17
+AC-DO,BASE PLAYERS AUTOGRAPH VARIATION,AFC Bournemouth,Ouattara,,Forward,,False,,16
+AC-DR,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Raya,,Goalkeeper,,False,,18
+AC-DRI,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Rice,,Midfielder,,False,,19
+AC-DS,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Silva,,Midfielder,,False,,17
+AC-DSO,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Solanke,,Forward,,False,,18
+AC-DU,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Udogie,,Defender,,False,,18
+AC-EAD,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Adebayor,,Forward,,False,,17
+AC-EE,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Eze,,Midfielder,,False,,17
+AC-EF,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Fernández,,Midfielder,,False,,16
+AC-EFE,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Ferguson,,Forward,,False,,16
+AC-EH,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Heskey,,Forward,,False,,17
+AC-EHA,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Haaland,,Forward,,False,,17
+AC-EM,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Martínez,,Goalkeeper,,False,,16
+AC-EMR,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Palmieri,,Defender,,False,,18
+AC-EN,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Nwaneri,,Forward,,False,,19
+AC-ES,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Estêvão,,Forward,,False,,16
+AC-ESR,BASE PLAYERS AUTOGRAPH VARIATION,Fulham,Smith Rowe,,Midfielder,,False,,17
+AC-EV,BASE PLAYERS AUTOGRAPH VARIATION,AFC Bournemouth,Evanilson,,Forward,,False,,16
+AC-EVDS,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,van der Sar,,Goalkeeper,,False,,17
+AC-FC,BASE PLAYERS AUTOGRAPH VARIATION,Brentford,Carvalho,,Midfielder,,False,,16
+AC-GB,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Bale,,Forward,,False,,18
+AC-GM,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Martinelli,,Forward,,False,,19
+AC-GN,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Neville,,Defender,,False,,17
+AC-GR,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Rutter,,Forward,,False,,16
+AC-HB,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Barnes,,Forward,,False,,18
+AC-HE,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Elliott,,Midfielder,,False,,17
+AC-HM,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Maguire,,Defender,,False,,17
+AC-IM,BASE PLAYERS AUTOGRAPH VARIATION,Leeds United,Meslier,,Goalkeeper,,False,,18
+AC-IN,BASE PLAYERS AUTOGRAPH VARIATION,Everton,Ndiaye,,Forward,,False,,17
+AC-JAR,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Riise,,Defender,,False,,17
+AC-JBO,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Bowen,,Forward,,False,,18
+AC-JBU,BASE PLAYERS AUTOGRAPH VARIATION,Fulham,Bullard,,Midfielder,,False,,17
+AC-JC,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Cole,,Midfielder,,False,,18
+AC-JCT,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Todibo,,Defender,,False,,18
+AC-JG,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Gvardiol,,Defender,,False,,17
+AC-JGA,BASE PLAYERS AUTOGRAPH VARIATION,Everton,Garner,,Midfielder,,False,,17
+AC-JGZ,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Gomez,,Defender,,False,,17
+AC-JH,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Hart,,Goalkeeper,,False,,17
+AC-JK,BASE PLAYERS AUTOGRAPH VARIATION,Fulham,King,,Midfielder,,False,,17
+AC-JM,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Maddison,,Midfielder,,False,,18
+AC-JMA,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Mata,,Midfielder,,False,,16
+AC-JP,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Pedro,,Forward,,False,,16
+AC-JPI,BASE PLAYERS AUTOGRAPH VARIATION,Everton,Pickford,,Goalkeeper,,False,,17
+AC-JR,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Ramsey,,Midfielder,,False,,16
+AC-JSL,BASE PLAYERS AUTOGRAPH VARIATION,Wolverhampton Wanderers,Strand Larsen,,Forward,,False,,18
+AC-JSO,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Stones,,Defender,,False,,17
+AC-JT,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Terry,,Defender,,False,,16
+AC-JZ,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Zirkzee,,Forward,,False,,18
+AC-KA,BASE PLAYERS AUTOGRAPH VARIATION,Brentford,Ajer,,Defender,,False,,16
+AC-KH,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Havertz,,Forward,,False,,19
+AC-KM,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Mainoo,,Midfielder,,False,,17
+AC-KS,BASE PLAYERS AUTOGRAPH VARIATION,Brentford,Schade,,Forward,,False,,16
+AC-LB,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Bergvall,,Midfielder,,False,,18
+AC-LCO,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Colwill,,Defender,,False,,16
+AC-LD,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Dunk,,Defender,,False,,16
+AC-LG,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Guilherme,,Forward,,False,,18
+AC-LH,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Hall,,Defender,,False,,18
+AC-LK,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,King,,Defender,,False,,18
+AC-LM,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Miley,,Midfielder,,False,,18
+AC-LO,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Orford,,Midfielder,,False,,18
+AC-LSA,BASE PLAYERS AUTOGRAPH VARIATION,Fulham,Saha,,Forward,,False,,17
+AC-LT,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Trossard,,Forward,,False,,19
+AC-LY,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Yoro,,Defender,,False,,17
+AC-MA,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Akanji,,Defender,,False,,17
+AC-MB,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Ballack,,Midfielder,,False,,16
+AC-MC,BASE PLAYERS AUTOGRAPH VARIATION,Wolverhampton Wanderers,Cunha,,Forward,,False,,18
+AC-MCA,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Cash,,Defender,,False,,16
+AC-MG,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Guéhi,,Defender,,False,,16
+AC-MK,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Kudus,,Midfielder,,False,,18
+AC-MKI,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Kilman,,Defender,,False,,18
+AC-MKO,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Kovačić,,Midfielder,,False,,17
+AC-ML,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Lacroix,,Defender,,False,,16
+AC-MLS,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Lewis-Skelly,,Midfielder,,False,,19
+AC-MM,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Moore,,Forward,,False,,18
+AC-MME,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Merino,,Midfielder,,False,,19
+AC-MMO,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Mount,,Midfielder,,False,,18
+AC-MN,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Nunes,,Midfielder,,False,,17
+AC-MO,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,O'Riley,,Midfielder,,False,,16
+AC-MOD,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Ødegaard,,Midfielder,,False,,19
+AC-MRI,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Richards,,Defender,,False,,17
+AC-MS,BASE PLAYERS AUTOGRAPH VARIATION,Nottingham Forest,Sels,,Goalkeeper,,False,,18
+AC-MSA,BASE PLAYERS AUTOGRAPH VARIATION,Arsenal,Saliba,,Defender,,False,,18
+AC-MU,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Ugarte,,Midfielder,,False,,17
+AC-NA,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Anelka,,Forward,,False,,16
+AC-NC,BASE PLAYERS AUTOGRAPH VARIATION,Brentford,Collins,,Defender,,False,,16
+AC-NJ,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Jackson,,Forward,,False,,16
+AC-NM,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Madueke,,Forward,,False,,16
+AC-NP,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Pope,,Goalkeeper,,False,,18
+AC-NV,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Vidić,,Defender,,False,,17
+AC-NW,BASE PLAYERS AUTOGRAPH VARIATION,Nottingham Forest,Williams,,Defender,,False,,18
+AC-OB,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Bobb,,Midfielder,,False,,17
+AC-OW,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Watkins,,Forward,,False,,16
+AC-PE,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Evra,,Defender,,False,,17
+AC-PF,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Foden,,Midfielder,,False,,17
+AC-PN,BASE PLAYERS AUTOGRAPH VARIATION,Everton,Neville,,Defender,,False,,17
+AC-PS,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Scholes,,Midfielder,,False,,17
+AC-RD,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Dias,,Defender,,False,,17
+AC-RG,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Gravenberch,,Midfielder,,False,,17
+AC-RJ,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,James,,Defender,,False,,16
+AC-RL,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Lewis,,Defender,,False,,17
+AC-RM,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Mahrez,,Forward,,False,,17
+AC-RNG,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,Ngumoha,,Forward,,False,,17
+AC-SA,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Adingra,,Forward,,False,,16
+AC-SAV,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Sávio,,Midfielder,,False,,17
+AC-SB,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Botman,,Defender,,False,,18
+AC-SG,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Given,,Goalkeeper,,False,,18
+AC-SHM,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Heung-Min,,Forward,,False,,18
+AC-SL,BASE PLAYERS AUTOGRAPH VARIATION,Manchester United,Lacey,,Forward,,False,,18
+AC-SP,BASE PLAYERS AUTOGRAPH VARIATION,Aston Villa,Petrov,,Midfielder,,False,,16
+AC-ST,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Tonali,,Midfielder,,False,,18
+AC-TA,BASE PLAYERS AUTOGRAPH VARIATION,AFC Bournemouth,Adams,,Midfielder,,False,,16
+AC-TAD,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Adarabioyo,,Defender,,False,,16
+AC-TAF,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,André Flo,,Forward,,False,,16
+AC-TC,BASE PLAYERS AUTOGRAPH VARIATION,Chelsea,Chalobah,,Defender,,False,,16
+AC-TDO,BASE PLAYERS AUTOGRAPH VARIATION,Wolverhampton Wanderers,Doyle,,Midfielder,,False,,18
+AC-TL,BASE PLAYERS AUTOGRAPH VARIATION,Newcastle United,Livramento,,Defender,,False,,18
+AC-TS,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Sheringham,,Forward,,False,,18
+AC-VR,BASE PLAYERS AUTOGRAPH VARIATION,Manchester City,Reis,,Defender,,False,,17
+AC-VVD,BASE PLAYERS AUTOGRAPH VARIATION,Liverpool FC,van Dijk,,Defender,,False,,17
+AC-WL,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Lankshear,,Forward,,False,,18
+AC-YA,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Ayari,,Midfielder,,False,,16
+AC-YAK,BASE PLAYERS AUTOGRAPH VARIATION,Everton,Yakubu,,Forward,,False,,17
+AC-YB,BASE PLAYERS AUTOGRAPH VARIATION,West Ham United,Benayoun,,Midfielder,,False,,18
+AC-YBO,BASE PLAYERS AUTOGRAPH VARIATION,Crystal Palace,Bolasie,,Midfielder,,False,,17
+AC-YM,BASE PLAYERS AUTOGRAPH VARIATION,Brighton & Hove Albion,Minteh,,Midfielder,,False,,16
+AC-YMH,BASE PLAYERS AUTOGRAPH VARIATION,Tottenham Hotspur,Min-hyeok,,Forward,,False,,18
+AC-YY,BASE PLAYERS AUTOGRAPH VARIATION,Brentford,Yarmoliuk,,Midfielder,,False,,16
+AC-ZA,BASE PLAYERS AUTOGRAPH VARIATION,Nottingham Forest,Abbott,,Defender,,False,,18
+421,BEAST MODE,Arsenal,Rice,,Midfielder,,False,,10
+422,BEAST MODE,Aston Villa,Rogers,,Midfielder,,False,,10
+423,BEAST MODE,AFC Bournemouth,Evanilson,,Forward,,False,,10
+424,BEAST MODE,Brentford,Wissa,,Forward,,False,,10
+425,BEAST MODE,Brighton & Hove Albion,Rutter,,Forward,,False,,10
+426,BEAST MODE,Chelsea,Fernández,,Midfielder,,False,,10
+427,BEAST MODE,Crystal Palace,Mateta,,Forward,,False,,10
+428,BEAST MODE,Everton,Beto,,Forward,,False,,10
+429,BEAST MODE,Liverpool FC,Konaté,,Defender,,False,,10
+430,BEAST MODE,Liverpool FC,van Dijk,,Defender,,False,,10
+431,BEAST MODE,Manchester City,Rodri,,Midfielder,,False,,10
+432,BEAST MODE,Manchester United,Garnacho,,Forward,,False,,10
+433,BEAST MODE,Newcastle United,Tonali,,Midfielder,,False,,10
+434,BEAST MODE,Nottingham Forest,Wood,,Forward,,False,,10
+435,BEAST MODE,Tottenham Hotspur,King,,Defender,,False,,10
+436,BEAST MODE,Tottenham Hotspur,Solanke,,Forward,,False,,10
+437,BEAST MODE,West Ham United,Palmieri,,Defender,,False,,10
+438,BEAST MODE,Wolverhampton Wanderers,Hee-chan,,Forward,,False,,10
+439,BEAST MODE,Burnley FC,Hannibal,,Midfielder,,False,,10
+440,BEAST MODE,Leeds United,James,,Forward,,False,,10
+BMA-AG,BEAST MODE AUTOGRAPH VARIATION,Manchester United,Garnacho,,Forward,,False,,19
+BMA-BET,BEAST MODE AUTOGRAPH VARIATION,Everton,Beto,,Forward,,False,,19
+BMA-CW,BEAST MODE AUTOGRAPH VARIATION,Nottingham Forest,Wood,,Forward,,False,,19
+BMA-DJ,BEAST MODE AUTOGRAPH VARIATION,Leeds United,James,,Forward,,False,,19
+BMA-DR,BEAST MODE AUTOGRAPH VARIATION,Arsenal,Rice,,Midfielder,,False,,19
+BMA-DS,BEAST MODE AUTOGRAPH VARIATION,Tottenham Hotspur,Solanke,,Forward,,False,,19
+BMA-EF,BEAST MODE AUTOGRAPH VARIATION,Chelsea,Fernández,,Midfielder,,False,,19
+BMA-EM,BEAST MODE AUTOGRAPH VARIATION,West Ham United,Palmieri,,Defender,,False,,19
+BMA-EV,BEAST MODE AUTOGRAPH VARIATION,AFC Bournemouth,Evanilson,,Forward,,False,,19
+BMA-GR,BEAST MODE AUTOGRAPH VARIATION,Brighton & Hove Albion,Rutter,,Forward,,False,,19
+BMA-HA,BEAST MODE AUTOGRAPH VARIATION,Burnley FC,Hannibal,,Midfielder,,False,,19
+BMA-JT,BEAST MODE AUTOGRAPH VARIATION,Chelsea,Terry,,Defender,,False,,19
+BMA-LK,BEAST MODE AUTOGRAPH VARIATION,Tottenham Hotspur,King,,Defender,,False,,19
+BMA-RO,BEAST MODE AUTOGRAPH VARIATION,Manchester City,Rodri,,Midfielder,,False,,19
+BMA-ST,BEAST MODE AUTOGRAPH VARIATION,Newcastle United,Tonali,,Midfielder,,False,,19
+BMA-VVD,BEAST MODE AUTOGRAPH VARIATION,Liverpool FC,van Dijk,,Defender,,False,,19
+BE,BLACK EDGE EDITION,Arsenal,1 Nwaneri,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Arsenal,2 Havertz,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Arsenal,3 Henry,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Aston Villa,4 Watkins,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Aston Villa,5 Malen,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Aston Villa,6 Dublin,,Forward,,False,,12
+BE,BLACK EDGE EDITION,AFC Bournemouth,7 Kluivert,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Brentford,8 Wissa,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Brentford,9 Mbeumo,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Brighton & Hove Albion,10 O'Riley,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Brighton & Hove Albion,11 Welbeck,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Chelsea,12 Páez,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Chelsea,13 Palmer,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Chelsea,14 Hazard,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Crystal Palace,15 Eze,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Crystal Palace,16 Nketiah,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Everton,17 Pickford,,Goalkeeper,,False,,12
+BE,BLACK EDGE EDITION,Everton,18 McNeil,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Fulham,19 Robinson,,Defender,,False,,12
+BE,BLACK EDGE EDITION,Fulham,20 Dempsey,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Fulham,21 Pereira,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Liverpool FC,22 Torres,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Liverpool FC,23 Ngumoha,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Liverpool FC,24 Salah,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Liverpool FC,25 Jota,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Manchester City,26 Echeverri,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Manchester City,27 Tevez,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Manchester City,28 Haaland,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Manchester City,29 Marmoush,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Manchester United,30 Mainoo,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Manchester United,31 Garnacho,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Manchester United,32 van Nistelrooy,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Newcastle United,33 Guimarães,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Newcastle United,34 Tonali,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Newcastle United,35 Shearer,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Nottingham Forest,36 Gibbs-White,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Nottingham Forest,37 Wood,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Tottenham Hotspur,38 Kulusevski,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Tottenham Hotspur,39 Heung-Min,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Tottenham Hotspur,40 Berbatov,,Forward,,False,,12
+BE,BLACK EDGE EDITION,West Ham United,41 Cole,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,West Ham United,42 Guilherme,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Wolverhampton Wanderers,43 André,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Wolverhampton Wanderers,44 Ince,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Wolverhampton Wanderers,45 Cunha,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Burnley FC,46 Brownhill,,Midfielder,,False,,12
+BE,BLACK EDGE EDITION,Burnley FC,47 Edwards,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Leeds United,48 Gnonto,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Leeds United,49 James,,Forward,,False,,12
+BE,BLACK EDGE EDITION,Leeds United,50 Hasselbaink,,Forward,,False,,12
+BEA-AS,BLACK EDGE EDITION AUTOGRAPHS,Newcastle United,Shearer,,Forward,,False,,20
+BEA-CD,BLACK EDGE EDITION AUTOGRAPHS,Fulham,Dempsey,,Midfielder,,False,,20
+BEA-CP,BLACK EDGE EDITION AUTOGRAPHS,Chelsea,Palmer,,Midfielder,,False,,20
+BEA-CW,BLACK EDGE EDITION AUTOGRAPHS,Nottingham Forest,Wood,,Forward,,False,,20
+BEA-EE,BLACK EDGE EDITION AUTOGRAPHS,Crystal Palace,Eze,,Midfielder,,False,,20
+BEA-EH,BLACK EDGE EDITION AUTOGRAPHS,Manchester City,Haaland,,Forward,,False,,20
+BEA-FT,BLACK EDGE EDITION AUTOGRAPHS,Liverpool FC,Torres,,Forward,,False,,20
+BEA-MC,BLACK EDGE EDITION AUTOGRAPHS,Wolverhampton Wanderers,Cunha,,Forward,,False,,20
+BEA-RN,BLACK EDGE EDITION AUTOGRAPHS,Liverpool FC,Ngumoha,,Forward,,False,,20
+BEA-SHM,BLACK EDGE EDITION AUTOGRAPHS,Tottenham Hotspur,Heung-Min,,Forward,,False,,20
+18,BREAKTHROUGH BALLERS,Arsenal,Lewis-Skelly,,Midfielder,,False,,7
+162,BREAKTHROUGH BALLERS,Fulham,King,,Midfielder,,False,,7
+216,BREAKTHROUGH BALLERS,Manchester United,Dorgu,,Defender,,False,,7
+234,BREAKTHROUGH BALLERS,Newcastle United,Miley,,Midfielder,,False,,7
+270,BREAKTHROUGH BALLERS,Tottenham Hotspur,Gray,,Midfielder,,False,,7
+288,BREAKTHROUGH BALLERS,West Ham United,Guilherme,,Forward,,False,,7
+306,BREAKTHROUGH BALLERS,Wolverhampton Wanderers,André,,Midfielder,,False,,7
+324,BREAKTHROUGH BALLERS,Burnley FC,Koleosho,,Forward,,False,,7
+342,BREAKTHROUGH BALLERS,Leeds United,Gray,,Forward,,False,,7
+360,BREAKTHROUGH BALLERS,Sunderland,Rigg,,Midfielder,,False,,8
+CK,CHROME KINGS,AFC Bournemouth,3 Smith,,Defender,,False,,10
+CK,CHROME KINGS,Brentford,4 Nørgaard,,Midfielder,,False,,10
+CK,CHROME KINGS,Brighton & Hove Albion,5 Dunk,,Defender,,False,,10
+CK,CHROME KINGS,Chelsea,6 Zola,,Forward,,False,,10
+CK,CHROME KINGS,Chelsea,7 Drogba,,Forward,,False,,10
+CK,CHROME KINGS,Crystal Palace,8 Clyne,,Defender,,False,,10
+CK,CHROME KINGS,Everton,9 Coleman,,Defender,,False,,11
+CK,CHROME KINGS,Fulham,10 Dempsey,,Midfielder,,False,,11
+CK,CHROME KINGS,Liverpool FC,11 Alonso,,Midfielder,,False,,11
+CK,CHROME KINGS,Liverpool FC,12 Gerrard,,Midfielder,,False,,11
+CK,CHROME KINGS,Manchester City,13 Silva,,Midfielder,,False,,11
+CK,CHROME KINGS,Manchester City,14 Agüero,,Forward,,False,,11
+CK,CHROME KINGS,Manchester United,15 Vidić,,Defender,,False,,11
+CK,CHROME KINGS,Newcastle United,16 Cole,,Forward,,False,,11
+CK,CHROME KINGS,Nottingham Forest,17 Keane,,Midfielder,,False,,11
+CK,CHROME KINGS,Tottenham Hotspur,18 Bale,,Forward,,False,,11
+CK,CHROME KINGS,West Ham United,19 Zamora,,Forward,,False,,11
+CK,CHROME KINGS,Wolverhampton Wanderers,20 Ince,,Midfielder,,False,,11
+CKA-AC,CHROME KINGS AUTOGRAPH VARIATION,Newcastle United,Cole,,Forward,,False,,19
+CKA-BZ,CHROME KINGS AUTOGRAPH VARIATION,West Ham United,Zamora,,Forward,,False,,19
+CKA-CF,CHROME KINGS AUTOGRAPH VARIATION,Arsenal,Fàbregas,,Midfielder,,False,,19
+CKA-DD,CHROME KINGS AUTOGRAPH VARIATION,Chelsea,Drogba,,Forward,,False,,19
+CKA-DM,CHROME KINGS AUTOGRAPH VARIATION,Fulham,Murphy,,Midfielder,,False,,19
+CKA-DS,CHROME KINGS AUTOGRAPH VARIATION,Manchester City,Silva,,Midfielder,,False,,19
+CKA-DY,CHROME KINGS AUTOGRAPH VARIATION,Aston Villa,Yorke,,Forward,,False,,19
+CKA-GB,CHROME KINGS AUTOGRAPH VARIATION,Tottenham Hotspur,Bale,,Forward,,False,,19
+CKA-GZ,CHROME KINGS AUTOGRAPH VARIATION,Chelsea,Zola,,Forward,,False,,19
+CKA-JFH,CHROME KINGS AUTOGRAPH VARIATION,Leeds United,Hasselbaink,,Forward,,False,,19
+CKA-JS,CHROME KINGS AUTOGRAPH VARIATION,Crystal Palace,Speroni,,Goalkeeper,,False,,19
+CKA-LB,CHROME KINGS AUTOGRAPH VARIATION,Everton,Baines,,Defender,,False,,19
+CKA-NC,CHROME KINGS AUTOGRAPH VARIATION,Crystal Palace,Clyne,,Defender,,False,,19
+CKA-NV,CHROME KINGS AUTOGRAPH VARIATION,Manchester United,Vidić,,Defender,,False,,19
+CKA-PI,CHROME KINGS AUTOGRAPH VARIATION,Wolverhampton Wanderers,Ince,,Midfielder,,False,,19
+CKA-RK,CHROME KINGS AUTOGRAPH VARIATION,Nottingham Forest,Keane,,Midfielder,,False,,19
+CKA-SA,CHROME KINGS AUTOGRAPH VARIATION,Manchester City,Agüero,,Forward,,False,,19
+CKA-SG,CHROME KINGS AUTOGRAPH VARIATION,Liverpool FC,Gerrard,,Midfielder,,False,,19
+CKA-WR,CHROME KINGS AUTOGRAPH VARIATION,Manchester United,Rooney,,Forward,,False,,19
+CKA-XA,CHROME KINGS AUTOGRAPH VARIATION,Liverpool FC,Alonso,,Midfielder,,False,,19
+DR,DIAMOND ROOKIES,AFC Bournemouth,1 Soler,,Defender,,False,,11
+DR,DIAMOND ROOKIES,Brighton & Hove Albion,2 Tzimas,,Forward,,False,,11
+DR,DIAMOND ROOKIES,Chelsea,3 Páez,,Midfielder,,False,,11
+DR,DIAMOND ROOKIES,Chelsea,4 Estêvão,,Forward,,False,,11
+DR,DIAMOND ROOKIES,Crystal Palace,5 Esse,,Midfielder,,False,,11
+DR,DIAMOND ROOKIES,Liverpool FC,6 Ngumoha,,Forward,,False,,11
+DR,DIAMOND ROOKIES,Manchester City,7 Echeverri,,Midfielder,,False,,11
+DR,DIAMOND ROOKIES,Manchester City,8 Heskey,,Forward,,False,,11
+DR,DIAMOND ROOKIES,Manchester United,9 Koné,,Midfielder,,False,,11
+DR,DIAMOND ROOKIES,Manchester United,10 Lacey,,Forward,,False,,11
+FF,FESTIVE FREEZE,Everton,1 Pickford,,Goalkeeper,,False,,14
+FF,FESTIVE FREEZE,Brighton & Hove Albion,2 Lamptey,,Defender,,False,,14
+FF,FESTIVE FREEZE,Everton,3 Baines,,Defender,,False,,14
+FF,FESTIVE FREEZE,Liverpool FC,4 van Dijk,,Defender,,False,,14
+FF,FESTIVE FREEZE,Burnley FC,5 Estève,,Defender,,False,,14
+FF,FESTIVE FREEZE,Crystal Palace,6 Guéhi,,Defender,,False,,14
+FF,FESTIVE FREEZE,Arsenal,7 Saka,,Forward,,False,,14
+FF,FESTIVE FREEZE,Liverpool FC,8 Gerrard,,Midfielder,,False,,14
+FF,FESTIVE FREEZE,Manchester City,9 Haaland,,Forward,,False,,14
+FF,FESTIVE FREEZE,Manchester City,10 Agüero,,Forward,,False,,14
+FF,FESTIVE FREEZE,Brentford,11 Wissa,,Forward,,False,,14
+FF,FESTIVE FREEZE,AFC Bournemouth,12 Adams,,Midfielder,,False,,14
+FF,FESTIVE FREEZE,Chelsea,13 Ballack,,Midfielder,,False,,14
+FF,FESTIVE FREEZE,Newcastle United,14 Isak,,Forward,,False,,14
+FF,FESTIVE FREEZE,Manchester United,15 Vidić,,Forward,,False,,14
+FF,FESTIVE FREEZE,Manchester United,16 Amad,,Forward,,False,,14
+FF,FESTIVE FREEZE,Brighton & Hove Albion,17 Minteh,,Midfielder,,False,,14
+FF,FESTIVE FREEZE,Aston Villa,18 Heskey,,Forward,,False,,14
+FF,FESTIVE FREEZE,Tottenham Hotspur,19 Solanke,,Forward,,False,,14
+FF,FESTIVE FREEZE,West Ham United,20 Bowen,,Forward,,False,,14
+FF,FESTIVE FREEZE,Nottingham Forest,21 Elanga,,Forward,,False,,14
+FF,FESTIVE FREEZE,Wolverhampton Wanderers,22 Semedo,,Defender,,False,,14
+FF,FESTIVE FREEZE,Aston Villa,23 Martínez,,Goalkeeper,,False,,14
+FF,FESTIVE FREEZE,Chelsea,24 James,,Defender,,False,,14
+17,FULL FORCE,Arsenal,Timber,,Defender,,False,,7
+35,FULL FORCE,Aston Villa,McGinn,,Midfielder,,False,,7
+53,FULL FORCE,AFC Bournemouth,Zabarnyi,,Defender,,False,,7
+71,FULL FORCE,Brentford,Nunes,,Forward,,False,,7
+89,FULL FORCE,Brighton & Hove Albion,Baleba,,Midfielder,,False,,7
+107,FULL FORCE,Chelsea,Cucurella,,Defender,,False,,7
+125,FULL FORCE,Crystal Palace,Mitchell,,Defender,,False,,7
+143,FULL FORCE,Everton,Mykolenko,,Defender,,False,,7
+161,FULL FORCE,Fulham,Bassey,,Defender,,False,,7
+179,FULL FORCE,Liverpool FC,Núñez,,Forward,,False,,7
+197,FULL FORCE,Manchester City,Gvardiol,,Defender,,False,,7
+215,FULL FORCE,Manchester United,Ugarte,,Midfielder,,False,,7
+233,FULL FORCE,Newcastle United,Joelinton,,Midfielder,,False,,7
+251,FULL FORCE,Nottingham Forest,Aina,,Defender,,False,,7
+269,FULL FORCE,Tottenham Hotspur,Moore,,Forward,,False,,7
+287,FULL FORCE,West Ham United,Wan-Bissaka,,Defender,,False,,7
+305,FULL FORCE,Wolverhampton Wanderers,Djiga,,Defender,,False,,7
+323,FULL FORCE,Burnley FC,Cullen,,Midfielder,,False,,7
+341,FULL FORCE,Leeds United,Struijk,,Defender,,False,,7
+359,FULL FORCE,Sunderland,Isidor,,Forward,,False,,7
+16,GENERATION NOW,Arsenal,Martinelli,,Forward,,False,,6
+34,GENERATION NOW,Aston Villa,Kamara,,Midfielder,,False,,6
+52,GENERATION NOW,AFC Bournemouth,Kerkez,,Defender,,False,,6
+70,GENERATION NOW,Brentford,Carvalho,,Midfielder,,False,,7
+88,GENERATION NOW,Brighton & Hove Albion,O'Riley,,Midfielder,,False,,7
+106,GENERATION NOW,Chelsea,Colwill,,Defender,,False,,7
+124,GENERATION NOW,Crystal Palace,Guéhi,,Defender,,False,,7
+142,GENERATION NOW,Everton,Ndiaye,,Forward,,False,,7
+160,GENERATION NOW,Fulham,Muniz,,Forward,,False,,7
+178,GENERATION NOW,Liverpool FC,Szoboszlai,,Midfielder,,False,,7
+196,GENERATION NOW,Manchester City,Doku,,Midfielder,,False,,7
+214,GENERATION NOW,Manchester United,Mainoo,,Midfielder,,False,,7
+232,GENERATION NOW,Newcastle United,Livramento,,Defender,,False,,7
+250,GENERATION NOW,Nottingham Forest,Murillo,,Defender,,False,,7
+268,GENERATION NOW,Tottenham Hotspur,Bergvall,,Midfielder,,False,,7
+286,GENERATION NOW,West Ham United,Summerville,,Forward,,False,,7
+304,GENERATION NOW,Wolverhampton Wanderers,Gomes,,Midfielder,,False,,7
+322,GENERATION NOW,Burnley FC,Pires,,Defender,,False,,7
+340,GENERATION NOW,Leeds United,Joseph,,Forward,,False,,7
+358,GENERATION NOW,Sunderland,Bellingham,,Midfielder,,False,,7
+GL,GOLD LIONS,Arsenal,1 Saka,,Forward,,False,,11
+GL,GOLD LIONS,Aston Villa,2 Watkins,,Forward,,False,,11
+GL,GOLD LIONS,AFC Bournemouth,3 Evanilson,,Forward,,False,,11
+GL,GOLD LIONS,Brentford,4 Mbeumo,,Forward,,False,,11
+GL,GOLD LIONS,Brighton & Hove Albion,5 Mitoma,,Forward,,False,,11
+GL,GOLD LIONS,Chelsea,6 Palmer,,Midfielder,,False,,11
+GL,GOLD LIONS,Chelsea,7 Hazard,,Forward,,False,,11
+GL,GOLD LIONS,Crystal Palace,8 Eze,,Midfielder,,False,,11
+GL,GOLD LIONS,Everton,9 Ndiaye,,Forward,,False,,11
+GL,GOLD LIONS,Manchester United,10 Amad,,Forward,,False,,11
+GL,GOLD LIONS,Liverpool FC,11 Salah,,Forward,,False,,11
+GL,GOLD LIONS,Manchester City,12 Haaland,,Forward,,False,,11
+GL,GOLD LIONS,Manchester United,13 Garnacho,,Forward,,False,,11
+GL,GOLD LIONS,Newcastle United,14 Isak,,Forward,,False,,11
+GL,GOLD LIONS,Nottingham Forest,15 Gibbs-White,,Midfielder,,False,,11
+GL,GOLD LIONS,Tottenham Hotspur,16 Heung-Min,,Forward,,False,,11
+GL,GOLD LIONS,West Ham United,17 Bowen,,Forward,,False,,11
+GL,GOLD LIONS,Wolverhampton Wanderers,18 Cunha,,Forward,,False,,11
+GL,GOLD LIONS,Burnley FC,19 Brownhill,,Midfielder,,False,,11
+GL,GOLD LIONS,Leeds United,20 Tanaka,,Midfielder,,False,,11
+441,HEADLINES,Arsenal,Ødegaard,,Midfielder,,False,,10
+442,HEADLINES,Aston Villa,Martínez,,Goalkeeper,,False,,10
+443,HEADLINES,Brentford,Schade,,Forward,,False,,10
+444,HEADLINES,Chelsea,Neto,,Forward,,False,,10
+445,HEADLINES,Everton,Pickford,,Goalkeeper,,False,,10
+446,HEADLINES,Liverpool FC,Gakpo,,Forward,,False,,10
+447,HEADLINES,Manchester City,Doku,,Midfielder,,False,,10
+448,HEADLINES,Manchester United,Amad,,Forward,,False,,10
+449,HEADLINES,Newcastle United,Murphy,,Midfielder,,False,,10
+450,HEADLINES,Tottenham Hotspur,Maddison,,Midfielder,,False,,10
+HV,HEAT VISION,Arsenal,1 Saka,,Forward,,False,,13
+HV,HEAT VISION,Aston Villa,2 Malen,,Forward,,False,,13
+HV,HEAT VISION,AFC Bournemouth,3 Semenyo,,Forward,,False,,13
+HV,HEAT VISION,Brentford,4 Wissa,,Forward,,False,,13
+HV,HEAT VISION,Brighton & Hove Albion,5 Mitoma,,Forward,,False,,13
+HV,HEAT VISION,Chelsea,6 Palmer,,Midfielder,,False,,13
+HV,HEAT VISION,Crystal Palace,7 Esse,,Midfielder,,False,,13
+HV,HEAT VISION,Everton,8 Ndiaye,,Forward,,False,,13
+HV,HEAT VISION,Fulham,9 Saha,,Forward,,False,,13
+HV,HEAT VISION,Liverpool FC,10 Díaz,,Forward,,False,,13
+HV,HEAT VISION,Manchester City,11 Marmoush,,Forward,,False,,13
+HV,HEAT VISION,Manchester United,12 Lacey,,Forward,,False,,13
+HV,HEAT VISION,Manchester United,13 Rooney,,Forward,,False,,13
+HV,HEAT VISION,Newcastle United,14 Gordon,,Forward,,False,,13
+HV,HEAT VISION,Nottingham Forest,15 Hudson-Odoi,,Forward,,False,,13
+HV,HEAT VISION,Tottenham Hotspur,16 Johnson,,Forward,,False,,13
+HV,HEAT VISION,West Ham United,17 Bowen,,Forward,,False,,13
+HV,HEAT VISION,Wolverhampton Wanderers,18 Cunha,,Forward,,False,,13
+HV,HEAT VISION,Burnley FC,19 Anthony,,Forward,,False,,13
+HV,HEAT VISION,Leeds United,20 Tanaka,,Midfielder,,False,,13
+HPA,HOME PITCH ADVANTAGE,Arsenal,1 Ødegaard,,Midfielder,,False,,13
+HPA,HOME PITCH ADVANTAGE,Aston Villa,2 Rogers,,Midfielder,,False,,13
+HPA,HOME PITCH ADVANTAGE,AFC Bournemouth,3 Semenyo,,Forward,,False,,13
+HPA,HOME PITCH ADVANTAGE,Brentford,4 Mbeumo,,Forward,,False,,13
+HPA,HOME PITCH ADVANTAGE,Brighton & Hove Albion,5 Pedro,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Chelsea,6 Estêvão,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Chelsea,7 Drogba,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Crystal Palace,8 Eze,,Midfielder,,False,,14
+HPA,HOME PITCH ADVANTAGE,Everton,9 Beto,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Liverpool FC,10 Gerrard,,Midfielder,,False,,14
+HPA,HOME PITCH ADVANTAGE,Liverpool FC,11 Ngumoha,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Manchester City,12 Touré,,Midfielder,,False,,14
+HPA,HOME PITCH ADVANTAGE,Manchester City,13 Haaland,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Manchester United,14 Fernandes,,Midfielder,,False,,14
+HPA,HOME PITCH ADVANTAGE,Manchester United,15 Ibrahimović,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Newcastle United,16 Gordon,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Nottingham Forest,17 Gibbs-White,,Midfielder,,False,,14
+HPA,HOME PITCH ADVANTAGE,Burnley FC,18 Edwards,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,Tottenham Hotspur,19 Bale,,Forward,,False,,14
+HPA,HOME PITCH ADVANTAGE,West Ham United,20 Bowen,,Forward,,False,,14
+PS,PERFECT STORM,Arsenal,1 Ødegaard,,Midfielder,,False,,13
+PS,PERFECT STORM,Aston Villa,2 Rogers,,Midfielder,,False,,13
+PS,PERFECT STORM,AFC Bournemouth,3 Adams,,Midfielder,,False,,13
+PS,PERFECT STORM,Brentford,4 Mbeumo,,Forward,,False,,13
+PS,PERFECT STORM,Brighton & Hove Albion,5 Pedro,,Forward,,False,,13
+PS,PERFECT STORM,Chelsea,6 Estêvão,,Forward,,False,,13
+PS,PERFECT STORM,Crystal Palace,7 Eze,,Midfielder,,False,,13
+PS,PERFECT STORM,Everton,8 McNeil,,Forward,,False,,13
+PS,PERFECT STORM,Liverpool FC,9 Núñez,,Forward,,False,,13
+PS,PERFECT STORM,Liverpool FC,10 Salah,,Forward,,False,,13
+PS,PERFECT STORM,Liverpool FC,11 Suárez,,Forward,,False,,13
+PS,PERFECT STORM,Manchester City,12 Haaland,,Forward,,False,,13
+PS,PERFECT STORM,Manchester United,13 Amad,,Forward,,False,,13
+PS,PERFECT STORM,Newcastle United,14 Isak,,Forward,,False,,13
+PS,PERFECT STORM,Nottingham Forest,15 Elanga,,Forward,,False,,13
+PS,PERFECT STORM,Tottenham Hotspur,16 Solanke,,Forward,,False,,13
+PS,PERFECT STORM,West Ham United,17 Kudus,,Midfielder,,False,,13
+PS,PERFECT STORM,Wolverhampton Wanderers,18 Gomes,,Midfielder,,False,,13
+PS,PERFECT STORM,Burnley FC,19 Koleosho,,Forward,,False,,13
+PS,PERFECT STORM,Leeds United,20 Aaronson,,Midfielder,,False,,13
+RE-AG,PREMIER RELICS,Manchester United,Garnacho,,Forward,,False,,15
+RE-AIS,PREMIER RELICS,Newcastle United,Isak,,Forward,,False,,15
+RE-AR,PREMIER RELICS,Fulham,Robinson,,Defender,,False,,15
+RE-AWB,PREMIER RELICS,West Ham United,Wan-Bissaka,,Defender,,False,,16
+RE-BET,PREMIER RELICS,Everton,Beto,,Forward,,False,,15
+RE-BS,PREMIER RELICS,Manchester City,Silva,,Midfielder,,False,,15
+RE-CB,PREMIER RELICS,Liverpool FC,Bradley,,Defender,,False,,15
+RE-CG,PREMIER RELICS,Liverpool FC,Gakpo,,Forward,,False,,15
+RE-CR,PREMIER RELICS,Crystal Palace,Richards,,Defender,,False,,15
+RE-CRO,PREMIER RELICS,Tottenham Hotspur,Romero,,Defender,,False,,15
+RE-CS,PREMIER RELICS,West Ham United,Summerville,,Forward,,False,,16
+RE-DD,PREMIER RELICS,Chelsea,Drogba,,Forward,,False,,15
+RE-DDA,PREMIER RELICS,Manchester United,Dalot,,Defender,,False,,15
+RE-DJ,PREMIER RELICS,Liverpool FC,Jota,,Forward,,False,,15
+RE-DN,PREMIER RELICS,Liverpool FC,Núñez,,Forward,,False,,15
+RE-ED,PREMIER RELICS,Manchester City,Ederson,,Goalkeeper,,False,,15
+RE-EE,PREMIER RELICS,Crystal Palace,Eze,,Midfielder,,False,,15
+RE-EF,PREMIER RELICS,Chelsea,Fernández,,Midfielder,,False,,15
+RE-EH,PREMIER RELICS,Manchester City,Haaland,,Forward,,False,,15
+RE-EM,PREMIER RELICS,Aston Villa,Martínez,,Goalkeeper,,False,,14
+RE-EME,PREMIER RELICS,West Ham United,Palmieri,,Defender,,False,,15
+RE-ESR,PREMIER RELICS,Fulham,Smith Rowe,,Midfielder,,False,,15
+RE-EV,PREMIER RELICS,AFC Bournemouth,Evanilson,,Forward,,False,,14
+RE-GRO,PREMIER RELICS,West Ham United,Rodríguez,,Midfielder,,False,,16
+RE-HC,PREMIER RELICS,Chelsea,Crespo,,Forward,,False,,15
+RE-HE,PREMIER RELICS,Liverpool FC,Elliott,,Midfielder,,False,,15
+RE-HK,PREMIER RELICS,Liverpool FC,Kewell,,Forward,,False,,15
+RE-HMC,PREMIER RELICS,Chelsea,Murray-Campbell,,Defender,,False,,15
+RE-JD,PREMIER RELICS,Manchester City,Doku,,Midfielder,,False,,15
+RE-JGR,PREMIER RELICS,Manchester City,Grealish,,Midfielder,,False,,15
+RE-JST,PREMIER RELICS,Manchester City,Stones,,Defender,,False,,15
+RE-JT,PREMIER RELICS,Chelsea,Terry,,Defender,,False,,15
+RE-KA,PREMIER RELICS,Brentford,Ajer,,Defender,,False,,15
+RE-KMA,PREMIER RELICS,Manchester United,Mainoo,,Midfielder,,False,,15
+RE-LC,PREMIER RELICS,Chelsea,Colwill,,Defender,,False,,15
+RE-LD,PREMIER RELICS,Brighton & Hove Albion,Dunk,,Defender,,False,,15
+RE-LH,PREMIER RELICS,Newcastle United,Hall,,Defender,,False,,15
+RE-LM,PREMIER RELICS,Newcastle United,Miley,,Midfielder,,False,,15
+RE-LO,PREMIER RELICS,West Ham United,Orford,,Midfielder,,False,,16
+RE-LS,PREMIER RELICS,Liverpool FC,Suárez,,Forward,,False,,15
+RE-MC,PREMIER RELICS,Wolverhampton Wanderers,Cunha,,Forward,,False,,16
+RE-MG,PREMIER RELICS,Chelsea,Gusto,,Defender,,False,,15
+RE-MKI,PREMIER RELICS,West Ham United,Kilman,,Defender,,False,,15
+RE-MM,PREMIER RELICS,Tottenham Hotspur,Moore,,Forward,,False,,15
+RE-MS,PREMIER RELICS,Liverpool FC,Salah,,Forward,,False,,15
+RE-MU,PREMIER RELICS,Manchester United,Ugarte,,Midfielder,,False,,15
+RE-NA,PREMIER RELICS,Manchester City,Aké,,Defender,,False,,15
+RE-NC,PREMIER RELICS,Brentford,Collins,,Defender,,False,,15
+RE-NF,PREMIER RELICS,West Ham United,Füllkrug,,Forward,,False,,16
+RE-NJ,PREMIER RELICS,Chelsea,Jackson,,Forward,,False,,15
+RE-PF,PREMIER RELICS,Manchester City,Foden,,Midfielder,,False,,15
+RE-PI,PREMIER RELICS,Manchester United,Ince,,Midfielder,,False,,15
+RE-RD,PREMIER RELICS,Manchester City,Dias,,Defender,,False,,15
+RE-RH,PREMIER RELICS,Manchester United,Højlund,,Forward,,False,,15
+RE-SA,PREMIER RELICS,Brighton & Hove Albion,Adingra,,Forward,,False,,15
+RE-SAV,PREMIER RELICS,Manchester City,Sávio,,Midfielder,,False,,15
+RE-SHM,PREMIER RELICS,Tottenham Hotspur,Heung-Min,,Forward,,False,,15
+RE-TL,PREMIER RELICS,Newcastle United,Livramento,,Defender,,False,,15
+RE-VVD,PREMIER RELICS,Liverpool FC,van Dijk,,Defender,,False,,15
+RE-ZI,PREMIER RELICS,Manchester United,Ibrahimović,,Forward,,False,,15
+361,PRO PARTNERSHIPS,Arsenal,Saliba,Magalhães,Defender,Defender,True,,8-8
+362,PRO PARTNERSHIPS,Aston Villa,Onana,Tielemans,Midfielder,Midfielder,True,,8-8
+363,PRO PARTNERSHIPS,AFC Bournemouth,Semenyo,Ouattara,Forward,Forward,True,,8-8
+364,PRO PARTNERSHIPS,Brentford,Collins,van den Berg,Defender,Defender,True,,8-8
+365,PRO PARTNERSHIPS,Brighton & Hove Albion,Mitoma,Adingra,Forward,Forward,True,,8-8
+366,PRO PARTNERSHIPS,Chelsea,Carvalho,Terry,Defender,Defender,True,,8-8
+367,PRO PARTNERSHIPS,Chelsea,Caicedo,Fernández,Midfielder,Midfielder,True,,8-8
+368,PRO PARTNERSHIPS,Crystal Palace,Kamada,Wharton,Midfielder,Midfielder,True,,8-8
+369,PRO PARTNERSHIPS,Everton,Tarkowski,Branthwaite,Defender,Defender,True,,8-8
+370,PRO PARTNERSHIPS,Sunderland,Le Fée,Roberts,Midfielder,Forward,True,,8-8
+371,PRO PARTNERSHIPS,Liverpool FC,Gravenberch,Mac Allister,Midfielder,Midfielder,True,,8-8
+372,PRO PARTNERSHIPS,Manchester City,Foden,Silva,Midfielder,Midfielder,True,,8-8
+373,PRO PARTNERSHIPS,Manchester United,Fernandes,Højlund,Midfielder,Forward,True,,8-8
+374,PRO PARTNERSHIPS,Newcastle United,Joelinton,Guimarães,Midfielder,Midfielder,True,,8-8
+375,PRO PARTNERSHIPS,Nottingham Forest,Aina,Hudson-Odoi,Defender,Forward,True,,8-8
+376,PRO PARTNERSHIPS,Tottenham Hotspur,Johnson,Kulusevski,Forward,Midfielder,True,,8-8
+377,PRO PARTNERSHIPS,Tottenham Hotspur,Anderton,Sheringham,Midfielder,Forward,True,,8-8
+378,PRO PARTNERSHIPS,Wolverhampton Wanderers,Guedes,Strand Larsen,Forward,Forward,True,,8-9
+379,PRO PARTNERSHIPS,Burnley FC,Estève,Pires,Defender,Defender,True,,9-9
+380,PRO PARTNERSHIPS,Leeds United,Rodon,Ampadu,Defender,Defender,True,,9-9
+401,PRO PRECISION,Arsenal,Havertz,,Forward,,False,,9
+402,PRO PRECISION,Aston Villa,Watkins,,Forward,,False,,9
+403,PRO PRECISION,AFC Bournemouth,Ouattara,,Forward,,False,,9
+404,PRO PRECISION,Brentford,Damsgaard,,Midfielder,,False,,9
+405,PRO PRECISION,Brighton & Hove Albion,Welbeck,,Forward,,False,,9
+406,PRO PRECISION,Chelsea,Jackson,,Forward,,False,,9
+407,PRO PRECISION,Crystal Palace,Nketiah,,Forward,,False,,9
+408,PRO PRECISION,Everton,Beto,,Forward,,False,,9
+409,PRO PRECISION,Liverpool FC,Fowler,,Forward,,False,,9
+410,PRO PRECISION,Liverpool FC,Jota,,Forward,,False,,9
+411,PRO PRECISION,Manchester City,Foden,,Midfielder,,False,,9
+412,PRO PRECISION,Manchester United,Fernandes,,Midfielder,,False,,9
+413,PRO PRECISION,Manchester United,Rooney,,Forward,,False,,9
+414,PRO PRECISION,Newcastle United,Gordon,,Forward,,False,,9
+415,PRO PRECISION,Nottingham Forest,Awoniyi,,Forward,,False,,9
+416,PRO PRECISION,Tottenham Hotspur,Johnson,,Forward,,False,,9
+417,PRO PRECISION,West Ham United,Kudus,,Midfielder,,False,,9
+418,PRO PRECISION,Wolverhampton Wanderers,Strand Larsen,,Forward,,False,,9
+419,PRO PRECISION,Burnley FC,Brownhill,,Midfielder,,False,,9
+420,PRO PRECISION,Leeds United,Bamford,,Forward,,False,,10
+381,RETRO THREADS,Arsenal,Wright,,Forward,,False,,9
+382,RETRO THREADS,Aston Villa,Petrov,,Midfielder,,False,,9
+383,RETRO THREADS,AFC Bournemouth,Francis,,Defender,,False,,9
+384,RETRO THREADS,Manchester United,Cantona,,Forward,,False,,9
+385,RETRO THREADS,Brentford,Nørgaard,,Midfielder,,False,,9
+386,RETRO THREADS,Brighton & Hove Albion,Murray,,Forward,,False,,9
+387,RETRO THREADS,Chelsea,Lampard,,Midfielder,,False,,9
+388,RETRO THREADS,Crystal Palace,Johnson,,Forward,,False,,9
+389,RETRO THREADS,Everton,Lescott,,Defender,,False,,9
+390,RETRO THREADS,Fulham,Saha,,Forward,,False,,9
+391,RETRO THREADS,Liverpool FC,Carragher,,Defender,,False,,9
+392,RETRO THREADS,Manchester City,Richards,,Defender,,False,,9
+393,RETRO THREADS,Manchester United,Neville,,Defender,,False,,9
+394,RETRO THREADS,Newcastle United,Asprilla,,Forward,,False,,9
+395,RETRO THREADS,Nottingham Forest,Collymore,,Forward,,False,,9
+396,RETRO THREADS,Tottenham Hotspur,Keane,,Forward,,False,,9
+397,RETRO THREADS,West Ham United,Noble,,Midfielder,,False,,9
+398,RETRO THREADS,Wolverhampton Wanderers,Doyle,,Forward,,False,,9
+399,RETRO THREADS,Burnley FC,Lennon,,Midfielder,,False,,9
+400,RETRO THREADS,Leeds United,Hasselbaink,,Forward,,False,,9
+1,TEAM BADGES,Arsenal,Arsenal,,,,False,,1
+19,TEAM BADGES,Aston Villa,Aston Villa,,,,False,,1
+37,TEAM BADGES,AFC Bournemouth,AFC Bournemouth,,,,False,,1
+55,TEAM BADGES,Brentford,Brentford,,,,False,,1
+73,TEAM BADGES,Brighton & Hove Albion,Brighton & Hove Albion,,,,False,,2
+91,TEAM BADGES,Chelsea,Chelsea,,,,False,,2
+109,TEAM BADGES,Crystal Palace,Crystal Palace,,,,False,,2
+127,TEAM BADGES,Everton,Everton,,,,False,,3
+145,TEAM BADGES,Fulham,Fulham,,,,False,,3
+163,TEAM BADGES,Liverpool FC,Liverpool FC,,,,False,PL CHAMPIONS,3
+181,TEAM BADGES,Manchester City,Manchester City,,,,False,,4
+199,TEAM BADGES,Manchester United,Manchester United,,,,False,,4
+217,TEAM BADGES,Newcastle United,Newcastle United,,,,False,,4
+235,TEAM BADGES,Nottingham Forest,Nottingham Forest,,,,False,,4
+253,TEAM BADGES,Tottenham Hotspur,Tottenham Hotspur,,,,False,,5
+271,TEAM BADGES,West Ham United,West Ham United,,,,False,,5
+289,TEAM BADGES,Wolverhampton Wanderers,Wolverhampton Wanderers,,,,False,,5
+307,TEAM BADGES,Burnley FC,Burnley FC,,,,False,,6
+325,TEAM BADGES,Leeds United,Leeds United,,,,False,,6
+343,TEAM BADGES,Sunderland,Sunderland,,,,False,,6
+36,TEKKERS,Aston Villa,Malen,,Forward,,False,,8
+54,TEKKERS,AFC Bournemouth,Kluivert,,Forward,,False,,8
+72,TEKKERS,Brentford,Schade,,Forward,,False,,8
+90,TEKKERS,Brighton & Hove Albion,O'Riley,,Midfielder,,False,,8
+108,TEKKERS,Chelsea,Madueke,,Forward,,False,,8
+126,TEKKERS,Crystal Palace,Sarr,,Forward,,False,,8
+144,TEKKERS,Everton,Ndiaye,,Forward,,False,,8
+180,TEKKERS,Liverpool FC,Díaz,,Forward,,False,,8
+198,TEKKERS,Manchester City,Sávio,,Midfielder,,False,,8
+252,TEKKERS,Nottingham Forest,Elanga,,Forward,,False,,8
